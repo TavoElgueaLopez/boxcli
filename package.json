@@ -38,7 +38,7 @@
 		"csv": "^6.3.3",
 		"date-fns": "^1.29.0",
 		"debug": "^4.4.0",
-		"express": "^4.22.1",
+		"express": "^5.2.1",
 		"fs-extra": "^10.1.0",
 		"inquirer": "^8.2.7",
 		"js-yaml": "^4.1.1",
@@ -53,7 +53,7 @@
 		"semver": "^7.7.3"
 	},
 	"devDependencies": {
-		"@oclif/test": "^3.2.15",
+		"@oclif/test": "^4.1.22",
 		"@typescript-eslint/eslint-plugin": "^8.17.0",
 		"babel-eslint": "^10.1.0",
 		"baseline-browser-mapping": "^2.9.11",
